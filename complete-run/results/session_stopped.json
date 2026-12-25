@@ -8,7 +8,7 @@
   "CU_upper": 7.897233151205381,
   "utc": "2026-10-20T04:33:22.217054+00:00",
   "reason": "budget upper bound reached",
-  "stop_output": "[colab] Stopping session 'b10-118b'...\n[colab] Session terminated.\n",
+  "stop_output": "[colab] Stopping session 'b10-complete'...\n[colab] Session terminated.\n",
   "usage_before": "Current balance: 86.39 compute units\nUsage rate: 3.16/hr\nActive assignments: 3\n",
   "usage_after": "Current balance: 86.39 compute units\nUsage rate: 1.62/hr\nActive assignments: 2\n"
 }

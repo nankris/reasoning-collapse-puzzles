@@ -1,0 +1,360 @@
+{
+  "records": 417,
+  "sha256": "46c5faa3bd2ce000d7f6a0c43267028488bd456035d9a1f49e47e7dae72ef38c",
+  "grade_mismatches": 0,
+  "control_cases": 336,
+  "cells": [
+    {
+      "n": 3,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 9
+    },
+    {
+      "n": 3,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 25,
+      "best_role_solved": 25
+    },
+    {
+      "n": 4,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 1,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 4,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 25,
+      "best_role_solved": 25
+    },
+    {
+      "n": 5,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 3,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 5,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 2,
+        "n": 5,
+        "ci95": [
+          0.11762077423264783,
+          0.769275718723987
+        ]
+      },
+      "capped": 1,
+      "pair_solved": 2,
+      "best_role_solved": 2
+    },
+    {
+      "n": 8,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 25,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 8,
+      "thinking": false,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 8,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 12,
+        "ci95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ]
+      },
+      "capped": 12,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 8,
+      "thinking": true,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 9,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 25,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 9,
+      "thinking": false,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 9,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 25,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 9,
+      "thinking": true,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 10,
+      "thinking": false,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 25,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 10,
+      "thinking": false,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 10,
+      "thinking": true,
+      "arm": "moves",
+      "accuracy": {
+        "k": 0,
+        "n": 25,
+        "ci95": [
+          1.3877787807814457e-17,
+          0.13319225093904846
+        ]
+      },
+      "capped": 25,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    },
+    {
+      "n": 10,
+      "thinking": true,
+      "arm": "program",
+      "accuracy": {
+        "k": 25,
+        "n": 25,
+        "ci95": [
+          0.8668077490609515,
+          0.9999999999999999
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    }
+  ],
+  "registered_verdicts": {
+    "H1": "INCONCLUSIVE: required sample incomplete",
+    "H2": "INCONCLUSIVE: required sample incomplete",
+    "H3": "INCONCLUSIVE: required sample incomplete",
+    "H4": "INCONCLUSIVE: required sample incomplete"
+  },
+  "large": {
+    "responses": 137,
+    "accuracy": {
+      "k": 0,
+      "n": 137,
+      "ci95": [
+        1.734723475976807e-18,
+        0.027275057024116055
+      ]
+    },
+    "early": {
+      "k": 133,
+      "n": 137,
+      "ci95": [
+        0.9273350116145921,
+        0.9885884748371526
+      ]
+    },
+    "looping": {
+      "k": 131,
+      "n": 137,
+      "ci95": [
+        0.9077469207673288,
+        0.9797758374223464
+      ]
+    },
+    "no_final_answer": 4,
+    "illegal_answers": 133,
+    "median_first_illegal": 5.0,
+    "max_first_illegal": 12,
+    "median_ci95": [
+      5.0,
+      5.0
+    ],
+    "reasons": {
+      "empty_source": 2,
+      "larger_on_smaller": 128,
+      "bad_peg": 3,
+      "no_final_pairs": 4
+    },
+    "pair_solved": 0,
+    "best_role_solved": 0,
+    "periods": {
+      "10": 4,
+      "3": 102,
+      "8": 6,
+      "6": 6,
+      "2": 2,
+      "4": 3,
+      "5": 2,
+      "12": 2,
+      "11": 1,
+      "9": 2,
+      "7": 1
+    }
+  },
+  "elapsed_seconds": 3.9252119640000274,
+  "peak_rss_kib": 95772
+}

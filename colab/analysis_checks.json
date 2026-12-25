@@ -1,0 +1,106 @@
+[
+  {
+    "total": 30,
+    "early": 21,
+    "result": {
+      "saved": 30,
+      "planned": 30,
+      "solved": {
+        "k": 0,
+        "n": 30,
+        "ci95": [
+          0,
+          0.11351339317396876
+        ]
+      },
+      "early_among_failures": {
+        "k": 21,
+        "n": 30,
+        "ci95": [
+          0.5212421254128504,
+          0.8333525173175619
+        ]
+      },
+      "verdict": "SUPPORTS majority early-illegal among failures",
+      "late_or_cut": 9
+    }
+  },
+  {
+    "total": 30,
+    "early": 20,
+    "result": {
+      "saved": 30,
+      "planned": 30,
+      "solved": {
+        "k": 0,
+        "n": 30,
+        "ci95": [
+          0,
+          0.11351339317396876
+        ]
+      },
+      "early_among_failures": {
+        "k": 20,
+        "n": 30,
+        "ci95": [
+          0.4878005164454384,
+          0.8076950191632386
+        ]
+      },
+      "verdict": "INCONCLUSIVE",
+      "late_or_cut": 10
+    }
+  },
+  {
+    "total": 30,
+    "early": 9,
+    "result": {
+      "saved": 30,
+      "planned": 30,
+      "solved": {
+        "k": 0,
+        "n": 30,
+        "ci95": [
+          0,
+          0.11351339317396876
+        ]
+      },
+      "early_among_failures": {
+        "k": 9,
+        "n": 30,
+        "ci95": [
+          0.16664748268243793,
+          0.47875787458714947
+        ]
+      },
+      "verdict": "OPPOSES majority early-illegal among failures",
+      "late_or_cut": 21
+    }
+  },
+  {
+    "total": 29,
+    "early": 29,
+    "result": {
+      "saved": 29,
+      "planned": 30,
+      "solved": {
+        "k": 0,
+        "n": 29,
+        "ci95": [
+          0,
+          0.11696979849974075
+        ]
+      },
+      "early_among_failures": {
+        "k": 29,
+        "n": 29,
+        "ci95": [
+          0.8830302015002593,
+          1
+        ]
+      },
+      "verdict": "INCONCLUSIVE",
+      "late_or_cut": 0
+    }
+  }
+]

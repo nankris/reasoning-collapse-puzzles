@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "program_on:8",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7358008,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7358008,
+      "labels": [
+        "J",
+        "D",
+        "L"
+      ],
+      "nonce": 38177830
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:18",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7348018,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7348018,
+      "labels": [
+        "B",
+        "C",
+        "J"
+      ],
+      "nonce": 21376417
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:6",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7356006,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7356006,
+      "labels": [
+        "A",
+        "M",
+        "G"
+      ],
+      "nonce": 54816341
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:4",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7354004,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7354004,
+      "labels": [
+        "J",
+        "G",
+        "K"
+      ],
+      "nonce": 49847860
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:1",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7366001,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7366001,
+      "labels": [
+        "D",
+        "M",
+        "J"
+      ],
+      "nonce": 76886494
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:0",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7330000,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7330000,
+      "labels": [
+        "K",
+        "M",
+        "C"
+      ],
+      "nonce": 26172253
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:3",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7368003,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7368003,
+      "labels": [
+        "J",
+        "A",
+        "L"
+      ],
+      "nonce": 84602256
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:28",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7328028,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7328028,
+      "labels": [
+        "C",
+        "G",
+        "H"
+      ],
+      "nonce": 98738945
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:13",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7313013,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7313013,
+      "labels": [
+        "K",
+        "C",
+        "B"
+      ],
+      "nonce": 5077891
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_on:2",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7352002,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7352002,
+      "labels": [
+        "D",
+        "H",
+        "G"
+      ],
+      "nonce": 59240739
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:25",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7325025,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7325025,
+      "labels": [
+        "H",
+        "D",
+        "B"
+      ],
+      "nonce": 81086404
+    },
+    "cap": 16384
+  },
+  {
+    "id": "enumeration:3",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7333003,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7333003,
+      "labels": [
+        "E",
+        "L",
+        "F"
+      ],
+      "nonce": 8936362
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:14",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7314014,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7314014,
+      "labels": [
+        "F",
+        "D",
+        "J"
+      ],
+      "nonce": 47989293
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:8",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7373008,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7373008,
+      "labels": [
+        "B",
+        "H",
+        "M"
+      ],
+      "nonce": 22524230
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:6",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7336006,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7336006,
+      "labels": [
+        "J",
+        "H",
+        "M"
+      ],
+      "nonce": 79182059
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:0",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7300000,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7300000,
+      "labels": [
+        "M",
+        "H",
+        "J"
+      ],
+      "nonce": 75353061
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:9",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7374009,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7374009,
+      "labels": [
+        "K",
+        "C",
+        "D"
+      ],
+      "nonce": 51413018
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:7",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7372007,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7372007,
+      "labels": [
+        "C",
+        "H",
+        "K"
+      ],
+      "nonce": 55725326
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:11",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7341011,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7341011,
+      "labels": [
+        "L",
+        "G",
+        "D"
+      ],
+      "nonce": 68943836
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:0",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7350000,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7350000,
+      "labels": [
+        "D",
+        "K",
+        "C"
+      ],
+      "nonce": 72959004
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:1",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7301001,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7301001,
+      "labels": [
+        "E",
+        "L",
+        "B"
+      ],
+      "nonce": 741331
+    },
+    "cap": 16384
+  },
+  {
+    "id": "enumeration:10",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7340010,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7340010,
+      "labels": [
+        "G",
+        "J",
+        "E"
+      ],
+      "nonce": 45936978
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:15",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7345015,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7345015,
+      "labels": [
+        "L",
+        "J",
+        "H"
+      ],
+      "nonce": 47466809
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:12",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7342012,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7342012,
+      "labels": [
+        "M",
+        "F",
+        "D"
+      ],
+      "nonce": 46289194
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:11",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7376011,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7376011,
+      "labels": [
+        "M",
+        "H",
+        "B"
+      ],
+      "nonce": 5740233
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:4",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7334004,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7334004,
+      "labels": [
+        "G",
+        "A",
+        "B"
+      ],
+      "nonce": 87496097
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:12",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7362012,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7362012,
+      "labels": [
+        "H",
+        "M",
+        "A"
+      ],
+      "nonce": 35785593
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:13",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7378013,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7378013,
+      "labels": [
+        "B",
+        "K",
+        "H"
+      ],
+      "nonce": 5172607
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:13",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7363013,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7363013,
+      "labels": [
+        "D",
+        "M",
+        "F"
+      ],
+      "nonce": 70841974
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:6",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7306006,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7306006,
+      "labels": [
+        "A",
+        "D",
+        "B"
+      ],
+      "nonce": 1053087
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:12",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7312012,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7312012,
+      "labels": [
+        "B",
+        "H",
+        "G"
+      ],
+      "nonce": 89231272
+    },
+    "cap": 16384
+  },
+  {
+    "id": "enumeration:8",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7338008,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7338008,
+      "labels": [
+        "J",
+        "L",
+        "F"
+      ],
+      "nonce": 74143065
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:19",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7349019,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7349019,
+      "labels": [
+        "A",
+        "G",
+        "D"
+      ],
+      "nonce": 42153858
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:29",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7329029,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7329029,
+      "labels": [
+        "C",
+        "L",
+        "A"
+      ],
+      "nonce": 55032329
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:5",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7370005,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7370005,
+      "labels": [
+        "D",
+        "F",
+        "J"
+      ],
+      "nonce": 56873190
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:17",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7347017,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7347017,
+      "labels": [
+        "A",
+        "F",
+        "D"
+      ],
+      "nonce": 80687298
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:5",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7335005,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7335005,
+      "labels": [
+        "J",
+        "D",
+        "F"
+      ],
+      "nonce": 23473377
+    },
+    "cap": 3072
+  },
+  {
+    "id": "pilot_off:0",
+    "cell": "pilot_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7381000,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7381000,
+      "labels": [
+        "G",
+        "L",
+        "C"
+      ],
+      "nonce": 5346234
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:9",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7359009,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7359009,
+      "labels": [
+        "H",
+        "F",
+        "E"
+      ],
+      "nonce": 98726042
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:15",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7315015,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7315015,
+      "labels": [
+        "L",
+        "J",
+        "E"
+      ],
+      "nonce": 78512302
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_on:5",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7355005,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7355005,
+      "labels": [
+        "C",
+        "L",
+        "F"
+      ],
+      "nonce": 63570668
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:5",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7305005,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7305005,
+      "labels": [
+        "H",
+        "F",
+        "D"
+      ],
+      "nonce": 18370927
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_on:11",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7361011,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7361011,
+      "labels": [
+        "B",
+        "A",
+        "M"
+      ],
+      "nonce": 44467235
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:8",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7308008,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7308008,
+      "labels": [
+        "H",
+        "F",
+        "G"
+      ],
+      "nonce": 6596904
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:10",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7310010,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7310010,
+      "labels": [
+        "J",
+        "G",
+        "M"
+      ],
+      "nonce": 30557343
+    },
+    "cap": 16384
+  },
+  {
+    "id": "enumeration:2",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7332002,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7332002,
+      "labels": [
+        "A",
+        "B",
+        "H"
+      ],
+      "nonce": 68006235
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:16",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7346016,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7346016,
+      "labels": [
+        "C",
+        "K",
+        "F"
+      ],
+      "nonce": 82373589
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:19",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7319019,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7319019,
+      "labels": [
+        "C",
+        "G",
+        "J"
+      ],
+      "nonce": 24603453
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:14",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7379014,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7379014,
+      "labels": [
+        "H",
+        "B",
+        "G"
+      ],
+      "nonce": 52290906
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:3",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7303003,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7303003,
+      "labels": [
+        "A",
+        "J",
+        "M"
+      ],
+      "nonce": 18247637
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:26",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7326026,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7326026,
+      "labels": [
+        "E",
+        "C",
+        "A"
+      ],
+      "nonce": 55389556
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:12",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7377012,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7377012,
+      "labels": [
+        "F",
+        "E",
+        "C"
+      ],
+      "nonce": 36176896
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:4",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7304004,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7304004,
+      "labels": [
+        "F",
+        "A",
+        "C"
+      ],
+      "nonce": 4057017
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:18",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7318018,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7318018,
+      "labels": [
+        "D",
+        "A",
+        "L"
+      ],
+      "nonce": 54356637
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:21",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7321021,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7321021,
+      "labels": [
+        "J",
+        "H",
+        "L"
+      ],
+      "nonce": 5449297
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:23",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7323023,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7323023,
+      "labels": [
+        "J",
+        "A",
+        "M"
+      ],
+      "nonce": 18978799
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:16",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7316016,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7316016,
+      "labels": [
+        "F",
+        "K",
+        "D"
+      ],
+      "nonce": 74161828
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:17",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7317017,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7317017,
+      "labels": [
+        "J",
+        "E",
+        "F"
+      ],
+      "nonce": 95523208
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_on:3",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7353003,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7353003,
+      "labels": [
+        "G",
+        "H",
+        "D"
+      ],
+      "nonce": 49319663
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:7",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7337007,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7337007,
+      "labels": [
+        "F",
+        "H",
+        "L"
+      ],
+      "nonce": 16805217
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:1",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7331001,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7331001,
+      "labels": [
+        "L",
+        "G",
+        "J"
+      ],
+      "nonce": 39122838
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:7",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7357007,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7357007,
+      "labels": [
+        "E",
+        "K",
+        "J"
+      ],
+      "nonce": 66079214
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:27",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7327027,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7327027,
+      "labels": [
+        "L",
+        "K",
+        "B"
+      ],
+      "nonce": 78148046
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_on:10",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7360010,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7360010,
+      "labels": [
+        "H",
+        "F",
+        "A"
+      ],
+      "nonce": 24373315
+    },
+    "cap": 3072
+  },
+  {
+    "id": "pilot_on:0",
+    "cell": "pilot_on",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7380000,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7380000,
+      "labels": [
+        "L",
+        "J",
+        "K"
+      ],
+      "nonce": 98483841
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:20",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7320020,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7320020,
+      "labels": [
+        "E",
+        "B",
+        "G"
+      ],
+      "nonce": 21862926
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:4",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7369004,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7369004,
+      "labels": [
+        "H",
+        "F",
+        "A"
+      ],
+      "nonce": 62848303
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:1",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7351001,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7351001,
+      "labels": [
+        "H",
+        "D",
+        "L"
+      ],
+      "nonce": 65211119
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:14",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7344014,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7344014,
+      "labels": [
+        "J",
+        "H",
+        "L"
+      ],
+      "nonce": 70983171
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_on:14",
+    "cell": "program_on",
+    "n": 8,
+    "thinking": true,
+    "arm": "program",
+    "seed": 7364014,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7364014,
+      "labels": [
+        "C",
+        "H",
+        "G"
+      ],
+      "nonce": 14047935
+    },
+    "cap": 3072
+  },
+  {
+    "id": "program_off:0",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7365000,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7365000,
+      "labels": [
+        "H",
+        "E",
+        "B"
+      ],
+      "nonce": 35475404
+    },
+    "cap": 3072
+  },
+  {
+    "id": "enumeration:13",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7343013,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7343013,
+      "labels": [
+        "H",
+        "K",
+        "M"
+      ],
+      "nonce": 83088366
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:11",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7311011,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7311011,
+      "labels": [
+        "B",
+        "L",
+        "H"
+      ],
+      "nonce": 70176138
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:6",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7371006,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7371006,
+      "labels": [
+        "L",
+        "J",
+        "G"
+      ],
+      "nonce": 82668494
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:7",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7307007,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7307007,
+      "labels": [
+        "E",
+        "D",
+        "F"
+      ],
+      "nonce": 55917758
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:2",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7367002,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7367002,
+      "labels": [
+        "D",
+        "M",
+        "L"
+      ],
+      "nonce": 64337028
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:24",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7324024,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7324024,
+      "labels": [
+        "D",
+        "K",
+        "J"
+      ],
+      "nonce": 30492100
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:2",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7302002,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7302002,
+      "labels": [
+        "C",
+        "J",
+        "F"
+      ],
+      "nonce": 51014776
+    },
+    "cap": 16384
+  },
+  {
+    "id": "enumeration:9",
+    "cell": "enumeration",
+    "n": 8,
+    "thinking": false,
+    "arm": "moves",
+    "seed": 7339009,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7339009,
+      "labels": [
+        "C",
+        "F",
+        "M"
+      ],
+      "nonce": 19712758
+    },
+    "cap": 3072
+  },
+  {
+    "id": "transition:9",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7309009,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7309009,
+      "labels": [
+        "J",
+        "H",
+        "G"
+      ],
+      "nonce": 79435665
+    },
+    "cap": 16384
+  },
+  {
+    "id": "transition:22",
+    "cell": "transition",
+    "n": 6,
+    "thinking": true,
+    "arm": "moves",
+    "seed": 7322022,
+    "instance": {
+      "family": "hanoi",
+      "n": 6,
+      "seed": 7322022,
+      "labels": [
+        "C",
+        "B",
+        "E"
+      ],
+      "nonce": 16260364
+    },
+    "cap": 16384
+  },
+  {
+    "id": "program_off:10",
+    "cell": "program_off",
+    "n": 8,
+    "thinking": false,
+    "arm": "program",
+    "seed": 7375010,
+    "instance": {
+      "family": "hanoi",
+      "n": 8,
+      "seed": 7375010,
+      "labels": [
+        "J",
+        "G",
+        "H"
+      ],
+      "nonce": 96967948
+    },
+    "cap": 3072
+  }
+]

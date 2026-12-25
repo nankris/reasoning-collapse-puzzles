@@ -8,3 +8,10 @@
 | 04 | complete | [Program arm not like-for-like](04-program-arm-not-like-for-like.md) | Medium | Disclosed |
 
 The [pilot-run](../pilot-run/) folder also notes that it is superseded by the [complete run](../complete-run/) (465/750 responses missing there).
+
+## Corrected publication snapshot
+
+- [Replay indexing, verifier agreement and inference scope](05-replay-indexing-and-overinterpretation.md): corrects the first-error index, distinguishes absent answers, and supersedes the blanket verdict-lock claim in issue 02.
+- [Local launch dependencies](06-local-run-launch-failures.md): resolved measurement-launch failures; no data loss.
+
+Current descriptive tables and diagnostics are under [`replay-controls/`](../replay-controls/). Historical result files remain unchanged.

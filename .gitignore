@@ -23,3 +23,13 @@ node_modules/
 **/colab_key*
 **/colab_rsa*
 **/.local/
+
+# added 25 Dec 2026: never commit databases, caches, env or key files
+.env
+.env.*
+*.pyc
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.db

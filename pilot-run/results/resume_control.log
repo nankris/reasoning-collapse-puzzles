@@ -1,11 +1,11 @@
 2026-10-18T19:30:02.567133+00:00 saved 280 remaining_budget_minutes 74.2
 2026-10-18T19:30:49.348179+00:00 saved 280 remaining_budget_minutes 73.4
 2026-10-18T19:31:00.843288+00:00 saved 280 remaining_budget_minutes 117.9
-TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/resume.log', '/workspace/work/tig/118-reasoning-collapse-puzzles/figures/resume_run.txt.partial']' timed out after 35 seconds
+TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/resume.log', 'pilot-run/figures/resume_run.txt.partial']' timed out after 35 seconds
 2026-10-18T19:32:50.431233+00:00 saved 280 remaining_budget_minutes 116.0
 2026-10-18T19:33:38.951761+00:00 saved 280 remaining_budget_minutes 115.2
 2026-10-18T19:34:27.461422+00:00 saved 280 remaining_budget_minutes 114.4
-TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/exp118/confirm_meta.json', '/workspace/work/tig/118-reasoning-collapse-puzzles/results/resume_meta.json.partial']' timed out after 35 seconds
+TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/reasoning-collapse/confirm_meta.json', 'pilot-run/results/resume_meta.json.partial']' timed out after 35 seconds
 2026-10-18T19:36:36.255130+00:00 saved 280 remaining_budget_minutes 112.3
 2026-10-18T19:37:23.022846+00:00 saved 280 remaining_budget_minutes 111.5
 2026-10-18T19:38:10.292958+00:00 saved 280 remaining_budget_minutes 110.7
@@ -32,7 +32,7 @@ TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/exp118/c
 2026-10-18T19:55:42.684901+00:00 saved 285 remaining_budget_minutes 93.2
 2026-10-18T19:56:30.334181+00:00 saved 285 remaining_budget_minutes 92.4
 2026-10-18T19:57:44.313476+00:00 saved 285 remaining_budget_minutes 91.1
-TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/exp118/confirm_meta.json', '/workspace/work/tig/118-reasoning-collapse-puzzles/results/resume_meta.json.partial']' timed out after 35 seconds
+TimeoutExpired Command '['colab', 'download', '-s', 'b9-118', '/content/reasoning-collapse/confirm_meta.json', 'pilot-run/results/resume_meta.json.partial']' timed out after 35 seconds
 2026-10-18T19:59:51.499722+00:00 saved 285 remaining_budget_minutes 89.0
 2026-10-18T20:00:38.084380+00:00 saved 285 remaining_budget_minutes 88.2
 2026-10-18T20:01:24.578656+00:00 saved 285 remaining_budget_minutes 87.5

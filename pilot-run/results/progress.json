@@ -1,7 +1,7 @@
 {
   "stage": "complete_inconclusive",
   "session": "b9-118",
-  "remote_root": "/content/exp118",
+  "remote_root": "/content/reasoning-collapse",
   "remote_log": "/content/resume32.log",
   "pilot_command": "nohup python -u /content/run_gpu.py --phase pilot > /content/pilot.log 2>&1 &",
   "initial_balance": 127.05,

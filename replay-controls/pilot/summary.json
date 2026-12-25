@@ -1,0 +1,31 @@
+{
+  "records": 12,
+  "sha256": "46c5faa3bd2ce000d7f6a0c43267028488bd456035d9a1f49e47e7dae72ef38c",
+  "grade_mismatches": 0,
+  "control_cases": 336,
+  "cells": [
+    {
+      "n": 8,
+      "thinking": false,
+      "arm": "program",
+      "accuracy": {
+        "k": 12,
+        "n": 12,
+        "ci95": [
+          0.7575059933447592,
+          1
+        ]
+      },
+      "capped": 0,
+      "pair_solved": 0,
+      "best_role_solved": 0
+    }
+  ],
+  "registered_verdicts": {
+    "H1": "INCONCLUSIVE: required sample incomplete",
+    "H2": "INCONCLUSIVE: required sample incomplete",
+    "H3": "INCONCLUSIVE: required sample incomplete",
+    "H4": "INCONCLUSIVE: required sample incomplete"
+  },
+  "elapsed_seconds": 0.31762416599985954
+}

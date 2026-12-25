@@ -24,12 +24,12 @@
 {"records": 305, "missing": 445, "generated_tokens": 876956, "elapsed_GPU_minutes": 54.9795303662618, "CU_estimate": 1.4111412814405229, "CU_upper": 1.4294677922089896, "utc": "2026-10-20T00:21:38.771833+00:00"}
 {"records": 306, "missing": 444, "generated_tokens": 893340, "elapsed_GPU_minutes": 56.18041814963023, "CU_estimate": 1.4419640675743421, "CU_upper": 1.460690874473254, "utc": "2026-10-20T00:22:50.825099+00:00"}
 Traceback (most recent call last):
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/watch.py", line 10, in <module>
+  File "complete-run/scripts/watch.py", line 10, in <module>
     try:main()
         ~~~~^^
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 10, in main
-    snap=cmd(['exec','-s','b10-118b','--file',str(R/'scripts/snapshot_remote.py'),'--timeout','25'])
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 6, in cmd
+  File "complete-run/scripts/poll_once.py", line 10, in main
+    snap=cmd(['exec','-s','b10-complete','--file',str(R/'scripts/snapshot_remote.py'),'--timeout','25'])
+  File "complete-run/scripts/poll_once.py", line 6, in cmd
     return subprocess.run(['colab',*args],text=True,capture_output=True,timeout=timeout)
            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/subprocess.py", line 557, in run
@@ -45,7 +45,7 @@ Traceback (most recent call last):
     raise TimeoutExpired(
     ...<2 lines>...
             stderr=b''.join(stderr_seq) if stderr_seq else None)
-subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-118b', '--file', '/workspace/work/tig/118b-reasoning-collapse-complete/scripts/snapshot_remote.py', '--timeout', '25']' timed out after 55 seconds
+subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-complete', '--file', 'complete-run/scripts/snapshot_remote.py', '--timeout', '25']' timed out after 55 seconds
 {"records": 307, "missing": 443, "generated_tokens": 909724, "elapsed_GPU_minutes": 61.97197213570277, "CU_estimate": 1.5906139670875339, "CU_upper": 1.611271292471886, "utc": "2026-10-20T00:28:38.318375+00:00"}
 {"records": 308, "missing": 442, "generated_tokens": 926108, "elapsed_GPU_minutes": 63.049448843797045, "CU_estimate": 1.6182691890305942, "CU_upper": 1.6392856725215912, "utc": "2026-10-20T00:29:42.966944+00:00"}
 {"records": 308, "missing": 442, "generated_tokens": 926108, "elapsed_GPU_minutes": 64.11514482895534, "CU_estimate": 1.6456220525476668, "CU_upper": 1.6669937680323919, "utc": "2026-10-20T00:30:46.908700+00:00"}
@@ -69,17 +69,17 @@ subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-118b', '--file'
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 83.71707977851231, "CU_estimate": 2.1487383823076884, "CU_upper": 2.1766440759976704, "utc": "2026-10-20T00:50:52.687203+00:00"}
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 84.77522897322973, "CU_estimate": 2.1758975451760825, "CU_upper": 2.2041559556802115, "utc": "2026-10-20T00:51:56.176157+00:00"}
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 85.82171361843744, "CU_estimate": 2.202757317124473, "CU_upper": 2.231364555422465, "utc": "2026-10-20T00:52:58.965232+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 2.0508453845977783, "CU_estimate": 2.2588021212392384, "CU_upper": 2.2881372157891593, "utc": "2026-10-20T00:57:38.149521+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 3.1517199953397115, "CU_estimate": 2.287057902914948, "CU_upper": 2.3167599553585054, "utc": "2026-10-20T00:58:44.201985+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 4.239387857913971, "CU_estimate": 2.314974711999628, "CU_upper": 2.3450393199920656, "utc": "2026-10-20T00:59:49.462057+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 91.62059744596482, "allocation_elapsed_GPU_minutes": 5.6661655386288965, "CU_estimate": 2.3515953376081256, "CU_upper": 2.3821355378309885, "utc": "2026-10-20T01:01:15.068716+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 93.04014415343603, "allocation_elapsed_GPU_minutes": 7.085712226231893, "CU_estimate": 2.3880303691546123, "CU_upper": 2.419043751398722, "utc": "2026-10-20T01:02:40.241515+00:00"}
-DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
+DOWNLOAD_FAILED /content/reasoning-collapse/confirm_meta.json returncode 1
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 94.13074788649878, "allocation_elapsed_GPU_minutes": 8.176315951347352, "CU_estimate": 2.4160225314325756, "CU_upper": 2.4473994482517245, "utc": "2026-10-20T01:03:45.677738+00:00"}
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 95.8168601234754, "allocation_elapsed_GPU_minutes": 9.862428192297617, "CU_estimate": 2.4592994123856227, "CU_upper": 2.491238366516431, "utc": "2026-10-20T01:05:26.844472+00:00"}
 {"records": 317, "missing": 433, "generated_tokens": 1073564, "elapsed_GPU_minutes": 97.28438083728155, "allocation_elapsed_GPU_minutes": 11.329948902130127, "CU_estimate": 2.4969657771693337, "CU_upper": 2.529393904868762, "utc": "2026-10-20T01:06:54.895715+00:00"}
@@ -153,12 +153,12 @@ DOWNLOAD_FAILED /content/exp118/confirm_meta.json returncode 1
 {"records": 357, "missing": 393, "generated_tokens": 1728924, "elapsed_GPU_minutes": 183.8834824760755, "allocation_elapsed_GPU_minutes": 97.92905054092407, "CU_estimate": 4.719676052667035, "CU_upper": 4.780970547064145, "utc": "2026-10-20T02:33:30.841811+00:00"}
 {"records": 357, "missing": 393, "generated_tokens": 1728924, "elapsed_GPU_minutes": 184.97676910956702, "allocation_elapsed_GPU_minutes": 99.02233715454737, "CU_estimate": 4.747737075546053, "CU_upper": 4.809395999121666, "utc": "2026-10-20T02:34:36.439008+00:00"}
 Traceback (most recent call last):
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/watch.py", line 10, in <module>
+  File "complete-run/scripts/watch.py", line 10, in <module>
     try:main()
         ~~~~^^
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 61, in main
-    q=cmd(['exec','-s','b10-118b','--timeout','15'],input=code)
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 6, in cmd
+  File "complete-run/scripts/poll_once.py", line 61, in main
+    q=cmd(['exec','-s','b10-complete','--timeout','15'],input=code)
+  File "complete-run/scripts/poll_once.py", line 6, in cmd
     return subprocess.run(['colab',*args],text=True,capture_output=True,timeout=timeout,input=input)
            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/subprocess.py", line 557, in run
@@ -174,7 +174,7 @@ Traceback (most recent call last):
     raise TimeoutExpired(
     ...<2 lines>...
             stderr=b''.join(stderr_seq) if stderr_seq else None)
-subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-118b', '--timeout', '15']' timed out after 55 seconds
+subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-complete', '--timeout', '15']' timed out after 55 seconds
 {"records": 358, "missing": 392, "generated_tokens": 1745308, "elapsed_GPU_minutes": 186.9956935286522, "allocation_elapsed_GPU_minutes": 101.04126158555349, "CU_estimate": 4.799556135941876, "CU_upper": 4.86188803422451, "utc": "2026-10-20T02:36:37.574474+00:00"}
 {"records": 359, "missing": 391, "generated_tokens": 1761692, "elapsed_GPU_minutes": 188.2858652631442, "allocation_elapsed_GPU_minutes": 102.33143335580826, "CU_estimate": 4.832670544813739, "CU_upper": 4.895432500561078, "utc": "2026-10-20T02:37:54.984782+00:00"}
 {"records": 360, "missing": 390, "generated_tokens": 1778076, "elapsed_GPU_minutes": 189.36920868158342, "allocation_elapsed_GPU_minutes": 103.41477674643198, "CU_estimate": 4.860476358404425, "CU_upper": 4.923599428304037, "utc": "2026-10-20T02:38:59.985383+00:00"}
@@ -207,12 +207,12 @@ subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-118b', '--timeo
 {"records": 378, "missing": 372, "generated_tokens": 2072988, "elapsed_GPU_minutes": 224.39240092833836, "allocation_elapsed_GPU_minutes": 138.43796902894974, "CU_estimate": 5.75940496042437, "CU_upper": 5.834202427856127, "utc": "2026-10-20T03:14:01.376922+00:00"}
 {"records": 380, "missing": 370, "generated_tokens": 2105756, "elapsed_GPU_minutes": 225.48703600168227, "allocation_elapsed_GPU_minutes": 139.53260407845178, "CU_estimate": 5.787500593361589, "CU_upper": 5.862662939246496, "utc": "2026-10-20T03:15:07.055024+00:00"}
 Traceback (most recent call last):
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/watch.py", line 10, in <module>
+  File "complete-run/scripts/watch.py", line 10, in <module>
     try:main()
         ~~~~^^
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 61, in main
-    q=cmd(['exec','-s','b10-118b','--timeout','15'],input=code)
-  File "/workspace/work/tig/118b-reasoning-collapse-complete/scripts/poll_once.py", line 6, in cmd
+  File "complete-run/scripts/poll_once.py", line 61, in main
+    q=cmd(['exec','-s','b10-complete','--timeout','15'],input=code)
+  File "complete-run/scripts/poll_once.py", line 6, in cmd
     return subprocess.run(['colab',*args],text=True,capture_output=True,timeout=timeout,input=input)
            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.13/subprocess.py", line 557, in run
@@ -228,7 +228,7 @@ Traceback (most recent call last):
     raise TimeoutExpired(
     ...<2 lines>...
             stderr=b''.join(stderr_seq) if stderr_seq else None)
-subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-118b', '--timeout', '15']' timed out after 55 seconds
+subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-complete', '--timeout', '15']' timed out after 55 seconds
 {"records": 381, "missing": 369, "generated_tokens": 2122140, "elapsed_GPU_minutes": 227.4931114713351, "allocation_elapsed_GPU_minutes": 141.5386795202891, "CU_estimate": 5.838989862933424, "CU_upper": 5.914820900424322, "utc": "2026-10-20T03:17:07.419550+00:00"}
 {"records": 381, "missing": 369, "generated_tokens": 2122140, "elapsed_GPU_minutes": 229.30963134765625, "allocation_elapsed_GPU_minutes": 143.35519940853118, "CU_estimate": 5.885613873398304, "CU_upper": 5.96205041762193, "utc": "2026-10-20T03:18:56.410743+00:00"}
 {"records": 381, "missing": 369, "generated_tokens": 2122140, "elapsed_GPU_minutes": 230.48187769651412, "allocation_elapsed_GPU_minutes": 144.52744575738907, "CU_estimate": 5.915701529685656, "CU_upper": 5.992528822588921, "utc": "2026-10-20T03:20:06.745524+00:00"}
